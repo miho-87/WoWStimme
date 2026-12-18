@@ -1,0 +1,41 @@
+{
+  "places": [
+    "Ratchet", "Orgrimmar", "Thunder Bluff", "Undercity", "Crossroads",
+    "Camp Taurajo", "The Barrens", "Brachland", "Booty Bay", "Gadgetzan",
+    "Tanaris", "Ashenvale", "Thousand Needles", "Desolace", "Durotar",
+    "Mulgore", "Stranglethorn", "Schlingendorntal", "Tarren Mill", "Grom'gol",
+    "Stormwind", "Ironforge", "Darnassus", "Dalaran", "Westfall", "Un'Goro",
+    "Feralas", "Hillsbrad", "Silverpine Forest", "Badlands", "Blackrock"
+  ],
+  "instances": [
+    "Scarlet Monastery", "Scharlachrotes Kloster", "Razorfen Kraul", "Razorfen Downs",
+    "Wailing Caverns", "Höhlen des Wehklagens", "Shadowfang Keep", "Burg Schattenfang",
+    "Blackfathom Deeps", "Ragefire Chasm", "Deadmines", "Todesminen", "Gnomeregan",
+    "Uldaman", "Maraudon", "Zul'Farrak", "Blackrock Depths", "Blackrock Spire",
+    "Dire Maul", "Scholomance", "Stratholme", "Sunken Temple", "Onyxia", "Molten Core",
+    "Naxxramas", "Barrow Deeps", "Alcaz Prison", "Hyjal Summit"
+  ],
+  "terms": [
+    "WoW", "Dungeon", "Raid", "Tank", "Healer", "Heiler", "DPS", "Aggro", "Pull", "Boss",
+    "Trash", "Mobs", "Loot", "Buffs", "Debuff", "Cooldown", "Interrupt", "Dispel",
+    "Crowd Control", "Fear", "Taunt", "Wipe", "Respawn", "Summon", "Warlock",
+    "Hearthstone", "Soulstone", "Healthstone", "Mana", "Quest", "Questlog",
+    "Flightmaster", "Level", "Gear", "Main Tank", "Offtank", "Ready Check", "AFK",
+    "AoE", "Mount", "Drop"
+  ],
+  "aliases": {
+    "Ratschet": "Ratchet", "Rätchet": "Ratchet", "Ratched": "Ratchet", "Ratschett": "Ratchet",
+    "Orgrimar": "Orgrimmar", "Ogrimmar": "Orgrimmar", "Ork Grimar": "Orgrimmar",
+    "Thunderbluff": "Thunder Bluff", "Under City": "Undercity", "Storm Wind": "Stormwind",
+    "Iron Forge": "Ironforge", "Bootybay": "Booty Bay", "Camp Taurajo": "Camp Taurajo",
+    "Scharlach rotes Kloster": "Scharlachrotes Kloster", "Scarlett Monastery": "Scarlet Monastery",
+    "Razor Fen Kraul": "Razorfen Kraul", "Razor Fen Downs": "Razorfen Downs",
+    "Wailing Caverns": "Wailing Caverns", "Shadow Fang Keep": "Shadowfang Keep",
+    "Dead Mines": "Deadmines", "Black Rock Depths": "Blackrock Depths", "Zul Farrak": "Zul'Farrak",
+    "Zul Farak": "Zul'Farrak", "Zul’Farrak": "Zul'Farrak", "Maraudon": "Maraudon",
+    "Cool Down": "Cooldown", "Cool Downs": "Cooldowns", "De Buff": "Debuff",
+    "Ready Check": "Ready Check", "Readycheck": "Ready Check", "Off Tank": "Offtank",
+    "D P S": "DPS", "A F K": "AFK", "A O E": "AoE", "B R D": "BRD", "R F K": "RFK",
+    "S F K": "SFK", "R F D": "RFD", "Z F": "ZF", "L F G": "LFG"
+  }
+}

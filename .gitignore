@@ -1,0 +1,13 @@
+/build/
+.DS_Store
+*.app/
+*.log
+*.dSYM/
+*.xcuserstate
+xcuserdata/
+.env
+.env.*
+*.local
+*.m4a
+*.wav
+node_modules/

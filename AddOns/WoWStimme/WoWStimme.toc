@@ -1,0 +1,5 @@
+## Interface: 16001
+## Title: WoWStimme
+## Notes: Öffnet den letzten Chat für das DualSense-Diktat.
+## Version: 1.0
+WoWStimme.lua
