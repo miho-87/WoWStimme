@@ -10,7 +10,7 @@ Mit dem DualSense in WoW Forever auf dem Mac chatten. Halte das Touchpad gedrüc
 
 Du brauchst einen Mac mit lokaler deutscher Spracherkennung, einen verbundenen DualSense, ein Mikrofon und WoW Forever. Zum Bauen brauchst du die Xcode Command Line Tools mit Swift. Die App verwendet keine externen Sprachdienste und braucht keinen API-Schlüssel.
 
-1. Klone das private Repository und baue die App.
+1. Klone das Repository und baue die App.
 
    ```bash
    git clone https://github.com/miho-87/WoWStimme.git
